@@ -1,8 +1,12 @@
 #include <iostream>
+#include <clocale>
+
 using namespace std;
 
 int main()
 {
+    setlocale(LC_ALL, "Russian");
+    
     int size;
 
     cout << "Введите размер массива: ";
